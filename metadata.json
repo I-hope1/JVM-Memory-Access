@@ -1,0 +1,6 @@
+{
+  "name": "JVM Memory Access Lab — A1 Unsafe vs A2 Array",
+  "description": "Real HotSpot JVM benchmark comparing flattened fields with bootstrap @Stable offset table + Unsafe.getInt against int[] array indirection across L1-hot, dynamic index, dependency chain, and cache-miss workloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,406 @@
+{
+  "environment": {
+    "javaVersion": "21.0.13.1",
+    "vmName": "OpenJDK 64-Bit Server VM",
+    "vmVersion": "21.0.13.1+2-1-22.04.1-Ubuntu",
+    "osArch": "amd64",
+    "availableProcessors": 4,
+    "a1LoadedByBootstrap": true,
+    "a1FieldsContiguous": true,
+    "addressSizeBytes": 8,
+    "vmArgs": "-Xms512m -Xmx512m -XX:+AlwaysPreTouch --patch-module=java.base=/app/applet/bench/boot-classes --add-exports=java.base/jvmbench.boot=ALL-UNNAMED",
+    "mode": "fast",
+    "smallN": 256,
+    "largeN": 524288,
+    "smallOpsPerIter": 8000000,
+    "largeOpsPerIter": 1048576,
+    "warmupIters": 3,
+    "measureIters": 3
+  },
+  "memoryLayout": {
+    "a1FieldOffsets": [
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36
+    ],
+    "a1HeaderBytes": 12,
+    "a1TheoreticalInstanceBytes": 40,
+    "a2ArrFieldOffset": 12,
+    "a2IntArrayBaseOffset": 16,
+    "a2IntArrayIndexScale": 4,
+    "a2TheoreticalShellBytes": 16,
+    "a2TheoreticalArrayBytes": 48,
+    "a2TheoreticalTotalBytes": 64,
+    "measuredA1HeapBytesForLargeN": 23617384,
+    "measuredA2HeapBytesForLargeN": 36721104,
+    "measuredA1BytesPerObj": 45.05,
+    "measuredA2BytesPerObj": 70.04
+  },
+  "results": [
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a1_stable",
+      "meanNs": 0.7894,
+      "minNs": 0.759,
+      "maxNs": 0.8482,
+      "stddevNs": 0.0416,
+      "opsPerSecM": 1266.83,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a1_plain",
+      "meanNs": 1.1835,
+      "minNs": 1.1466,
+      "maxNs": 1.2211,
+      "stddevNs": 0.0304,
+      "opsPerSecM": 844.94,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a1_linear",
+      "meanNs": 2.5241,
+      "minNs": 0.8548,
+      "maxNs": 5.7214,
+      "stddevNs": 2.2616,
+      "opsPerSecM": 396.19,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a1_switch",
+      "meanNs": 0.75,
+      "minNs": 0.695,
+      "maxNs": 0.851,
+      "stddevNs": 0.0715,
+      "opsPerSecM": 1333.26,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a2_array",
+      "meanNs": 3.2322,
+      "minNs": 1.3064,
+      "maxNs": 6.9238,
+      "stddevNs": 2.6111,
+      "opsPerSecM": 309.38,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "const_idx_ring",
+      "variantId": "a2_final_array",
+      "meanNs": 1.2198,
+      "minNs": 1.1398,
+      "maxNs": 1.37,
+      "stddevNs": 0.1063,
+      "opsPerSecM": 819.83,
+      "checksum": 23612113687500
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a1_stable",
+      "meanNs": 3.2829,
+      "minNs": 1.5025,
+      "maxNs": 6.832,
+      "stddevNs": 2.5096,
+      "opsPerSecM": 304.61,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a1_plain",
+      "meanNs": 3.3816,
+      "minNs": 1.5671,
+      "maxNs": 6.8874,
+      "stddevNs": 2.4795,
+      "opsPerSecM": 295.72,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a1_linear",
+      "meanNs": 1.5165,
+      "minNs": 1.4456,
+      "maxNs": 1.58,
+      "stddevNs": 0.0551,
+      "opsPerSecM": 659.43,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a1_switch",
+      "meanNs": 4.9496,
+      "minNs": 3.1896,
+      "maxNs": 8.1586,
+      "stddevNs": 2.2727,
+      "opsPerSecM": 202.04,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a2_array",
+      "meanNs": 3.8528,
+      "minNs": 1.5325,
+      "maxNs": 7.693,
+      "stddevNs": 2.735,
+      "opsPerSecM": 259.55,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dyn_idx_l1",
+      "variantId": "a2_final_array",
+      "meanNs": 3.3533,
+      "minNs": 1.7935,
+      "maxNs": 6.4628,
+      "stddevNs": 2.1987,
+      "opsPerSecM": 298.22,
+      "checksum": 23465489525484
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a1_stable",
+      "meanNs": 14.3773,
+      "minNs": 7.5772,
+      "maxNs": 18.7415,
+      "stddevNs": 4.8724,
+      "opsPerSecM": 69.55,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a1_plain",
+      "meanNs": 13.605,
+      "minNs": 7.403,
+      "maxNs": 17.8002,
+      "stddevNs": 4.4755,
+      "opsPerSecM": 73.5,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a1_linear",
+      "meanNs": 8.8495,
+      "minNs": 5.5062,
+      "maxNs": 15.5241,
+      "stddevNs": 4.7196,
+      "opsPerSecM": 113,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a1_switch",
+      "meanNs": 7.9006,
+      "minNs": 4.9705,
+      "maxNs": 13.7266,
+      "stddevNs": 4.1197,
+      "opsPerSecM": 126.57,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a2_array",
+      "meanNs": 14.2884,
+      "minNs": 7.0489,
+      "maxNs": 19.0754,
+      "stddevNs": 5.2071,
+      "opsPerSecM": 69.99,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "dep_chain_l1",
+      "variantId": "a2_final_array",
+      "meanNs": 16.3127,
+      "minNs": 6.7728,
+      "maxNs": 23.4777,
+      "stddevNs": 7.0234,
+      "opsPerSecM": 61.3,
+      "checksum": 3454308
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a1_stable",
+      "meanNs": 10.9517,
+      "minNs": 10.7216,
+      "maxNs": 11.1846,
+      "stddevNs": 0.1891,
+      "opsPerSecM": 91.31,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a1_plain",
+      "meanNs": 32.2079,
+      "minNs": 12.2362,
+      "maxNs": 46.4053,
+      "stddevNs": 14.5348,
+      "opsPerSecM": 31.05,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a1_linear",
+      "meanNs": 26.763,
+      "minNs": 10.5711,
+      "maxNs": 58.6283,
+      "stddevNs": 22.5331,
+      "opsPerSecM": 37.36,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a1_switch",
+      "meanNs": 17.6367,
+      "minNs": 16.7392,
+      "maxNs": 18.8647,
+      "stddevNs": 0.8986,
+      "opsPerSecM": 56.7,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a2_array",
+      "meanNs": 32.7233,
+      "minNs": 15.8128,
+      "maxNs": 56.2117,
+      "stddevNs": 17.1361,
+      "opsPerSecM": 30.56,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_contig",
+      "variantId": "a2_final_array",
+      "meanNs": 33.9639,
+      "minNs": 15.7112,
+      "maxNs": 57.859,
+      "stddevNs": 17.6633,
+      "opsPerSecM": 29.44,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a1_stable",
+      "meanNs": 31.1464,
+      "minNs": 18.048,
+      "maxNs": 57.3063,
+      "stddevNs": 18.4979,
+      "opsPerSecM": 32.11,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a1_plain",
+      "meanNs": 28.8371,
+      "minNs": 15.3916,
+      "maxNs": 54.2499,
+      "stddevNs": 17.9797,
+      "opsPerSecM": 34.68,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a1_linear",
+      "meanNs": 11.705,
+      "minNs": 10.6067,
+      "maxNs": 13.0031,
+      "stddevNs": 0.9885,
+      "opsPerSecM": 85.43,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a1_switch",
+      "meanNs": 31.659,
+      "minNs": 18.2259,
+      "maxNs": 53.5964,
+      "stddevNs": 15.642,
+      "opsPerSecM": 31.59,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a2_array",
+      "meanNs": 40.726,
+      "minNs": 24.2664,
+      "maxNs": 65.1335,
+      "stddevNs": 17.6051,
+      "opsPerSecM": 24.55,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "large_rand_frag",
+      "variantId": "a2_final_array",
+      "meanNs": 57.0618,
+      "minNs": 37.4753,
+      "maxNs": 69.2993,
+      "stddevNs": 13.9928,
+      "opsPerSecM": 17.52,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a1_stable",
+      "meanNs": 2.3572,
+      "minNs": 2.1981,
+      "maxNs": 2.5849,
+      "stddevNs": 0.1652,
+      "opsPerSecM": 424.24,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a1_plain",
+      "meanNs": 2.5282,
+      "minNs": 2.2803,
+      "maxNs": 2.8156,
+      "stddevNs": 0.2203,
+      "opsPerSecM": 395.53,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a1_linear",
+      "meanNs": 17.9854,
+      "minNs": 2.4472,
+      "maxNs": 48.8836,
+      "stddevNs": 21.8484,
+      "opsPerSecM": 55.6,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a1_switch",
+      "meanNs": 2.914,
+      "minNs": 2.8405,
+      "maxNs": 2.976,
+      "stddevNs": 0.0559,
+      "opsPerSecM": 343.17,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a2_array",
+      "meanNs": 3.7142,
+      "minNs": 3.3963,
+      "maxNs": 4.0736,
+      "stddevNs": 0.278,
+      "opsPerSecM": 269.24,
+      "checksum": 11544875068416
+    },
+    {
+      "scenarioId": "seq_scan_large",
+      "variantId": "a2_final_array",
+      "meanNs": 18.422,
+      "minNs": 3.274,
+      "maxNs": 48.0018,
+      "stddevNs": 20.9181,
+      "opsPerSecM": 54.28,
+      "checksum": 11544875068416
+    }
+  ],
+  "ranAt": "2026-12-03T02:05:40.676Z"
+}
